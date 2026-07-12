@@ -1,0 +1,299 @@
+
+
+:root {
+  --color-fondo: #0F1229;
+  --color-fondo-2: #181C3A;
+  --color-superficie: #FFFFFF;
+  --color-superficie-2: #F4F4FA;
+  --color-texto: #1C1B29;
+  --color-acento: #7C3AED;
+  --color-acento-oscuro: #5B21B6;
+  --color-acento-2: #F4A100;
+  --radio-base: 14px;
+}
+
+* {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  color: var(--color-texto);
+  background-color: var(--color-superficie);
+}
+
+h1, h2, h3, h4, h5,
+.navbar-brand,
+.stat-number {
+  font-family: 'Sora', 'Inter', sans-serif;
+}
+
+.text-accent {
+  color: var(--color-acento-2);
+}
+
+/* ===================== NAVBAR ===================== */
+#mainNav {
+  background-color: rgba(15, 18, 41, 0.92);
+  backdrop-filter: blur(6px);
+  padding-top: 0.9rem;
+  padding-bottom: 0.9rem;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.3rem;
+  letter-spacing: 0.02em;
+}
+
+.navbar-nav .nav-link {
+  color: #D9D6EC;
+  font-weight: 500;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  color: var(--color-acento-2);
+}
+
+/* ===================== BOTONES ===================== */
+.btn-accent {
+  background-color: var(--color-acento-2);
+  border-color: var(--color-acento-2);
+  color: #241800;
+  font-weight: 600;
+  border-radius: 999px;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.btn-accent:hover,
+.btn-accent:focus {
+  background-color: #ffb733;
+  border-color: #ffb733;
+  color: #241800;
+  transform: translateY(-1px);
+}
+
+.btn-outline-light {
+  border-radius: 999px;
+  font-weight: 500;
+}
+
+.btn-filter {
+  border: 1px solid #DDD8F0;
+  background-color: var(--color-superficie);
+  color: var(--color-texto);
+  border-radius: 999px;
+  font-weight: 500;
+  padding: 0.5rem 1.1rem;
+  transition: all 0.15s ease;
+}
+
+.btn-filter:hover {
+  border-color: var(--color-acento);
+  color: var(--color-acento);
+}
+
+.btn-filter.active {
+  background-color: var(--color-acento);
+  border-color: var(--color-acento);
+  color: #fff;
+}
+
+/* ===================== HERO ===================== */
+.hero {
+  background: radial-gradient(circle at top right, var(--color-fondo-2), var(--color-fondo) 65%);
+  color: #F1EFFC;
+  min-height: 88vh;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--color-acento-2);
+}
+
+.hero-title {
+  font-weight: 800;
+  font-size: clamp(2.1rem, 4vw, 3.4rem);
+  line-height: 1.12;
+}
+
+.hero-text {
+  color: #C9C6E0;
+  font-size: 1.08rem;
+  max-width: 34rem;
+}
+
+.hero-stats {
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  padding-top: 1.5rem;
+}
+
+.hero-stats div {
+  display: flex;
+  flex-direction: column;
+}
+
+.stat-number {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.stat-label {
+  font-size: 0.8rem;
+  color: #9C98BF;
+}
+
+.hero-card {
+  background-color: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radio-base);
+  padding: 3rem 2rem;
+  color: #EFEBFF;
+}
+
+.hero-card i {
+  color: var(--color-acento-2);
+}
+
+/* ===================== SECCIÓN FILTROS ===================== */
+.bg-light-section {
+  background-color: var(--color-superficie-2);
+}
+
+/* ===================== ENCABEZADOS DE SECCIÓN ===================== */
+.section-heading h2 {
+  font-weight: 700;
+  font-size: 2rem;
+}
+
+/* ===================== TARJETAS DE EVENTOS ===================== */
+.event-card {
+  border: none;
+  border-radius: var(--radio-base);
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(15, 18, 41, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.event-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 30px rgba(15, 18, 41, 0.14);
+}
+
+.event-img {
+  height: 170px;
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-end;
+  padding: 0.9rem;
+}
+
+.bg-img-1 { background: linear-gradient(135deg, #7C3AED, #2A1466); }
+.bg-img-2 { background: linear-gradient(135deg, #1D4ED8, #0F1229); }
+.bg-img-3 { background: linear-gradient(135deg, #F4A100, #B45309); }
+.bg-img-4 { background: linear-gradient(135deg, #DB2777, #581C5F); }
+.bg-img-5 { background: linear-gradient(135deg, #059669, #064E3B); }
+.bg-img-6 { background: linear-gradient(135deg, #0EA5E9, #0F1229); }
+
+.badge-categoria {
+  background-color: rgba(255, 255, 255, 0.92);
+  color: var(--color-texto);
+  font-weight: 600;
+  font-size: 0.72rem;
+  border-radius: 999px;
+  padding: 0.4rem 0.75rem;
+}
+
+.event-date {
+  font-size: 0.82rem;
+  color: var(--color-acento);
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+.event-price {
+  font-weight: 700;
+  color: var(--color-texto);
+}
+
+/* ===================== CTA / NEWSLETTER ===================== */
+.cta-section {
+  background-color: var(--color-acento);
+  color: #fff;
+}
+
+.cta-section .form-control {
+  border-radius: 999px;
+  border: none;
+}
+
+#mensajeNewsletter {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+/* ===================== FOOTER ===================== */
+.footer {
+  background-color: var(--color-fondo);
+  color: #C9C6E0;
+}
+
+.footer h5, .footer h6 {
+  color: #fff;
+  font-weight: 700;
+}
+
+.footer-links li {
+  margin-bottom: 0.5rem;
+}
+
+.footer-links a {
+  color: #C9C6E0;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  color: var(--color-acento-2);
+}
+
+.text-secondary-light {
+  color: #9C98BF;
+}
+
+.footer-divider {
+  border-color: rgba(255, 255, 255, 0.1);
+  margin: 2rem 0 1.5rem;
+}
+
+/* ===================== RESPONSIVE ===================== */
+@media (max-width: 991.98px) {
+  .hero {
+    min-height: auto;
+    padding: 2rem 0;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .hero-title {
+    font-size: 2rem;
+  }
+
+  .btn-filter {
+    font-size: 0.85rem;
+    padding: 0.4rem 0.8rem;
+  }
+}
+
+/* Accesibilidad: foco visible para navegación por teclado */
+a:focus-visible,
+button:focus-visible,
+.form-control:focus-visible {
+  outline: 3px solid var(--color-acento-2);
+  outline-offset: 2px;
+}
